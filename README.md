@@ -106,7 +106,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 📬 Contact
 
-**Zian Rajeshkumar Surani**
-[LinkedIn](https://www.linkedin.com/in/zian-s-610243252) | [ziansurani1@gmail.com](mailto:ziansurani1@gmail.com)
+**Vaishnavi Soni**
+[LinkedIn](https://www.linkedin.com/in/vaishnavi-soni-27b461331) | [vaishnavisoni12091@gmail.com](mailto:vaishnavisoni1209@gmail.com)
 
 
